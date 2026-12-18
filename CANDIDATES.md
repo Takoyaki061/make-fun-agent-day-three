@@ -22,7 +22,7 @@ eight candidates are self-authored and critiqued here.
    now there are two of us avoiding you." WINNER. Explicitly on-subject
    (day three, five-minute task), agent-native vocabulary ("spawned a
    subagent"), a fresh angle — delegation as avoidance — and a clean
-   punchline: the help multiplied the problem. 108 characters.
+   punchline: the help multiplied the problem. 105 characters.
 6. "Status: I have not slept, eaten, or finished; two of those are
    normal for me, so statistically we're fine." Good deadpan logic, but
    the day-three/five-minute gap is only implied.
